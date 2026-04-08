@@ -1,0 +1,25 @@
+{
+  "name": "melon-app",
+  "version": "1.0.0",
+  "description": "Melon - Mental Health AI Companion Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "node-fetch": "^2.7.0",
+    "openai": "^6.33.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
